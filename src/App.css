@@ -1,0 +1,98 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f4f8;
+}
+
+.app {
+  padding: 25px;
+}
+
+.header {
+  background: #234b78;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+.header h1 {
+  margin-bottom: 10px;
+}
+
+.student-list {
+  max-width: 700px;
+  margin: 25px auto;
+}
+
+.student-list h2 {
+  color: #234b78;
+  margin-bottom: 15px;
+}
+
+.student-card {
+  background: white;
+  padding: 20px;
+  margin-bottom: 18px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px #ccc;
+}
+
+.student-card h2 {
+  color: #234b78;
+  margin-bottom: 10px;
+}
+
+.student-card p,
+.modal p {
+  margin: 10px 0;
+}
+
+button {
+  background: #234b78;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #163454;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.modal {
+  background: white;
+  padding: 30px;
+  width: 100%;
+  max-width: 400px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px #333;
+}
+
+.modal h2 {
+  color: #234b78;
+  margin-bottom: 20px;
+}
+
+button:focus-visible {
+  outline: 3px solid orange;
+  outline-offset: 3px;
+}
